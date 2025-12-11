@@ -1,0 +1,24 @@
+{
+  "name": "wallet-serverless",
+  "version": "1.0.0",
+  "description": "Serverless wallet application",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "serverless deploy",
+    "remove": "serverless remove",
+    "offline": "serverless offline"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1499.0",
+    "redis": "^4.6.12",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1",
+    "aws-xray-sdk-core": "^3.5.2"
+  },
+  "devDependencies": {
+    "serverless": "^3.38.0",
+    "serverless-offline": "^13.2.0",
+    "serverless-plugin-tracing": "^2.0.0"
+  }
+}
+
